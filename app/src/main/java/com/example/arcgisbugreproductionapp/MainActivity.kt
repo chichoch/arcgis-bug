@@ -24,6 +24,9 @@ import com.example.arcgisbugreproductionapp.ui.theme.ArcGISBugReproductionAppThe
 import java.util.concurrent.ExecutionException
 
 class MainActivity : ComponentActivity() {
+
+    // Set this to false for a case where it works.
+    private var isFailing: Boolean = true
     private var mapView: MapView? = null
     private var url: String = ""
     private var itemId: String = ""
@@ -31,7 +34,6 @@ class MainActivity : ComponentActivity() {
     private var username: String = ""
     private var password: String = ""
 
-    private var isFailing: Boolean = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
